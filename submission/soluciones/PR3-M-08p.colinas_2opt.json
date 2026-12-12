@@ -1,0 +1,136 @@
+{
+  "version": "ssii-estacion/1",
+  "practica": "PR3",
+  "instancia": "PR3-M-08p",
+  "algoritmo": "colinas_2opt",
+  "autores": [
+    "Elías Aoufi García <Elias.Aoufi@alu.uclm.es>",
+    "Soulaimane Ben Louaret <Soulaimane.Benlouaret1@alu.uclm.es>"
+  ],
+  "parametros": {
+    "repeticiones": 10
+  },
+  "presupuesto_evaluaciones": 5000,
+  "orden": [
+    1,
+    2,
+    7,
+    5,
+    8,
+    3,
+    6,
+    4
+  ],
+  "coste": 126,
+  "resumen": {
+    "repeticiones": 10,
+    "mejor": 126,
+    "peor": 126,
+    "media": 126.0,
+    "desviacion": 0.0
+  },
+  "ejecuciones": [
+    {
+      "semilla": 100,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 101,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 102,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 103,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 104,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 105,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 106,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 107,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 108,
+      "coste": 126,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 109,
+      "coste": 126,
+      "evaluaciones": 5000
+    }
+  ],
+  "convergencia": [
+    143,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126,
+    126
+  ]
+}

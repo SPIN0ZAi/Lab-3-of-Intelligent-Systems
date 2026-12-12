@@ -1,0 +1,138 @@
+{
+  "version": "ssii-estacion/1",
+  "practica": "PR3",
+  "instancia": "PR3-M-10p",
+  "algoritmo": "algoritmo_genetico",
+  "autores": [
+    "Elías Aoufi García <Elias.Aoufi@alu.uclm.es>",
+    "Soulaimane Ben Louaret <Soulaimane.Benlouaret1@alu.uclm.es>"
+  ],
+  "parametros": {
+    "repeticiones": 10
+  },
+  "presupuesto_evaluaciones": 5000,
+  "orden": [
+    1,
+    3,
+    10,
+    7,
+    4,
+    2,
+    8,
+    5,
+    6,
+    9
+  ],
+  "coste": 154,
+  "resumen": {
+    "repeticiones": 10,
+    "mejor": 154,
+    "peor": 154,
+    "media": 154.0,
+    "desviacion": 0.0
+  },
+  "ejecuciones": [
+    {
+      "semilla": 100,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 101,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 102,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 103,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 104,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 105,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 106,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 107,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 108,
+      "coste": 154,
+      "evaluaciones": 5000
+    },
+    {
+      "semilla": 109,
+      "coste": 154,
+      "evaluaciones": 5000
+    }
+  ],
+  "convergencia": [
+    222,
+    209,
+    191,
+    182,
+    171,
+    166,
+    166,
+    164,
+    164,
+    158,
+    158,
+    158,
+    158,
+    158,
+    158,
+    158,
+    158,
+    158,
+    158,
+    158,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154,
+    154
+  ]
+}
